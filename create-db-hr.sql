@@ -59,4 +59,3 @@ INSERT INTO `employees` VALUES (98374,'Estrellita','Daleman','Staff Accountant I
 INSERT INTO `employees` VALUES (115357,'Ivy','Fearey','Structural Engineer',92710,37270,5);
 
 
-
